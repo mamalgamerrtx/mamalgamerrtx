@@ -50,7 +50,7 @@
 |---|---|---|
 | 🎬 **Movie Search App** | Search movies from an external API, look them up by IMDb ID, and sort by title, popularity or rating | React, REST API |
 | 📚 **Bookstore App** | Browse books with dynamic results and interactive filtering | React |
-| 🖼️ **NFT Marketplace** *(in progress)* | Author profiles and NFT listings with dynamic UI | React |
+| 🖼️ **NFT Marketplace** | Author profiles and NFT listings with dynamic UI | React |
 | 🗣️ **Farsi AAC App** *(in progress)* | A communication tool for Farsi-speaking autistic people | — |
 
 **Calico Media marketing site (Frontend Simplified program)**

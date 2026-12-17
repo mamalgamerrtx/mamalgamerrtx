@@ -51,7 +51,7 @@
 | 🎬 **Movie Search App** | Search movies from an external API, look them up by IMDb ID, and sort by title, popularity or rating | React, REST API |
 | 📚 **Bookstore App** | Browse books with dynamic results and interactive filtering | React |
 | 🖼️ **NFT Marketplace** | Author profiles and NFT listings with dynamic UI | React |
-| 🗣️ **Farsi AAC App** *(in progress)* | A communication tool for Farsi-speaking autistic people | — |
+| 🗣️ **Farsi AAC App** | A communication tool for Farsi-speaking autistic people | Next.js *(in progress)* |
 
 **Calico Media marketing site (Frontend Simplified program)**
 - 🐛 Fixed 3 responsive layout bugs across mobile and tablet breakpoints
